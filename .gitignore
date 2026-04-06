@@ -1,0 +1,13 @@
+# Virtual environment — don't push this
+venv/
+
+# Environment variables — NEVER push API keys
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/

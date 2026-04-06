@@ -1,0 +1,10 @@
+# requirements.txt
+# These are all the Python libraries needed to run this project.
+# Install all of them at once by running: pip install -r requirements.txt
+
+streamlit              # Frontend UI framework — builds the web app using Python
+google-generativeai    # Google's Gemini AI SDK — used to call the LLM
+pandas                 # Data processing library — used to analyze nutrition data
+pydantic               # Data validation — used to define and validate LLM output structure
+python-dotenv          # Reads the .env file to load GOOGLE_API_KEY securely
+plotly                 # Interactive charts library — used for pie and bar charts
